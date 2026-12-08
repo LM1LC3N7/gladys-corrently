@@ -61,3 +61,5 @@ commercial use needs a licence from Corrently
 ([corrently.energy](https://corrently.energy/products/corrently-apis-rate-limit-erhohung)).
 Documentation: [corrently.io/books/grunstromindex](https://corrently.io/books/grunstromindex). The
 module itself is Apache-2.0.
+
+Corrently and its logo are trademarks of their respective owner. This integration is unofficial and is not affiliated with, endorsed or sponsored by their respective owner.

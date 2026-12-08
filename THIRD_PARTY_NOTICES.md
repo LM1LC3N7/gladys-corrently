@@ -27,3 +27,5 @@ SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED.
 ## @gladysassistant/integration-sdk
 
 Apache-2.0, the Gladys Assistant SDK (npm dependency).
+
+Corrently and its logo are trademarks of their respective owner. This integration is unofficial and is not affiliated with, endorsed or sponsored by their respective owner.

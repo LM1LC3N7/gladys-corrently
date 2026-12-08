@@ -26,6 +26,7 @@
 - No `keywords` in the manifest.
 - Status and test-button texts as { en, fr } objects (setConnectionStatus refuses a plain string;
   the SDK fake Gladys does not check it, a test does).
+- 2026-12-08 — Logo: not found; the header of https://www.corrently.de/ and https://www.corrently.io/ is text only (logo.png of the JSON-LD is a 404, gruenstromindex.de only shows a 0.5 s redirect splash); holder not unambiguous (footer corrently.de: 'Eine Marke der STROMDAO GmbH', impressum: 'eine Marke der Firstcon GmbH'), so 'their respective owner'.
 
 ## Later
 
